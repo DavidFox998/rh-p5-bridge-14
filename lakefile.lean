@@ -11,6 +11,7 @@ require mathlib from git
 -- `bost_connes` and `birch_swinnerton_dyer_143a1` were dropped — nothing in
 -- Towers/ imports from either package (verified by grep).
 
+@[default_target]
 lean_lib Towers where
   roots := #[`Towers]
 
